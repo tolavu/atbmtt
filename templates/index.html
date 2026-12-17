@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quizizz Ôn Tập ATBM HTTT</title>
+  <style>
+    :root {
+      --bg: #f4f6fb;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --primary: #6366f1;
+      --primary-hover: #4f46e5;
+      --success: #16a34a;
+      --success-bg: #dcfce7;
+      --danger: #dc2626;
+      --danger-bg: #fee2e2;
+      --warn: #d97706;
+      --warn-bg: #fef3c7;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+    body { margin: 0; background: var(--bg); color: var(--text); min-height: 100vh; display: flex; justify-content: center; padding: 20px; }
+    .container { width: 100%; max-width: 860px; }
+    .card { background: var(--card); border-radius: 16px; padding: 28px; box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06); border: 1px solid var(--border); }
+    h1 { margin: 0 0 8px; font-size: 26px; color: var(--primary); }
+    .subtitle { color: var(--muted); margin-bottom: 24px; font-size: 14px; }
+    .section { margin-bottom: 22px; }
+    .section-title { font-weight: 600; margin-bottom: 10px; font-size: 15px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 10px; }
+    .chip { display: flex; align-items: center; gap: 8px; padding: 10px 14px; border: 1.5px solid var(--border); border-radius: 10px; cursor: pointer; background: #fff; font-size: 14px; transition: 0.15s; }
+    .chip:hover { border-color: var(--primary); }
+    .chip input { accent-color: var(--primary); width: 16px; height: 16px; cursor: pointer; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    select, input[type="number"] { width: 100%; padding: 10px 12px; border-radius: 10px; border: 1.5px solid var(--border); font-size: 14px; background: #fff; }
+    .btn { border: none; border-radius: 10px; padding: 11px 18px; font-size: 14px; font-weight: 600; cursor: pointer; transition: 0.15s; }
+    .btn-primary { background: var(--primary); color: #fff; width: 100%; }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-outline { background: #fff; color: var(--text); border: 1.5px solid var(--border); }
+    .btn-outline:hover { background: #f8fafc; }
+    .btn-danger { background: var(--danger); color: #fff; }
+    .btn-flag { background: #fff; color: var(--warn); border: 1.5px solid #fcd34d; }
+    .btn-flag.active { background: var(--warn-bg); border-color: var(--warn); }
+    .hidden { display: none !important; }
+
+    /* Top bar during quiz */
+    .quiz-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 10px; }
+    .badge { padding: 6px 12px; border-radius: 999px; background: #eef2ff; color: var(--primary); font-weight: 600; font-size: 13px; }
+    .timer { font-weight: 700; font-size: 16px; padding: 6px 14px; border-radius: 999px; background: var(--warn-bg); color: #b45309; }
+    .timer.danger { background: var(--danger-bg); color: var(--danger); }
+    .progress-wrap { height: 8px; background: #e2e8f0; border-radius: 999px; overflow: hidden; margin-bottom: 20px; }
+    .progress-bar { height: 100%; background: var(--primary); width: 0%; transition: width 0.25s ease; }
+
+    .question-text { font-size: 19px; font-weight: 600; line-height: 1.5; margin-bottom: 20px; }
+    .options { display: grid; gap: 12px; }
+    .option { display: flex; align-items: flex-start; gap: 12px; padding: 14px 16px; border: 2px solid var(--border); border-radius: 12px; cursor: pointer; transition: 0.15s; background: #fff; text-align: left; width: 100%; font-size: 15px; color: var(--text); }
+    .option:hover:not(.disabled) { border-color: var(--primary); background: #f8fafc; }
+    .option.selected { border-color: var(--primary); background: #eef2ff; }
+    .option.correct { border-color: var(--success); background: var(--success-bg); color: #14532d; }
+    .option.wrong { border-color: var(--danger); background: var(--danger-bg); color: #7f1d1d; }
+    .option.disabled { cursor: default; }
+    .opt-key { min-width: 28px; height: 28px; border-radius: 8px; background: #f1f5f9; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 13px; }
+    .option.selected .opt-key { background: var(--primary); color: #fff; }
+    .option.correct .opt-key { background: var(--success); color: #fff; }
+    .option.wrong .opt-key { background: var(--danger); color: #fff; }
+
+    .nav-row { display: flex; justify-content: space-between; align-items: center; margin-top: 24px; gap: 10px; flex-wrap: wrap; }
+
+    /* Palette danh sách câu phía dưới */
+    .palette-card { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--border); }
+    .palette-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; font-size: 13px; color: var(--muted); }
+    .legend { display: flex; gap: 12px; flex-wrap: wrap; }
+    .legend span { display: inline-flex; align-items: center; gap: 5px; }
+    .dot { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+    .palette-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(40px, 1fr)); gap: 8px; }
+    .p-btn {
+      position: relative;
+      height: 38px;
+      border-radius: 8px;
+      border: 1.5px solid var(--border);
+      background: #fff;
+      font-weight: 600;
+      font-size: 13px;
+      cursor: pointer;
+      color: var(--text);
+      transition: 0.12s;
+    }
+    .p-btn:hover { border-color: var(--primary); }
+    .p-btn.current { outline: 2.5px solid var(--primary); outline-offset: 1px; }
+    .p-btn.answered { background: #eef2ff; border-color: var(--primary); color: var(--primary); }
+    .p-btn.ok { background: var(--success-bg); border-color: var(--success); color: #14532d; }
+    .p-btn.bad { background: var(--danger-bg); border-color: var(--danger); color: #7f1d1d; }
+    .p-btn.flagged { border-color: var(--warn); background: var(--warn-bg); color: #92400e; }
+    .p-btn.flagged::after {
+      content: "★";
+      position: absolute;
+      top: -6px;
+      right: -4px;
+      font-size: 11px;
+      color: var(--warn);
+    }
+
+    .score-box { text-align: center; padding: 20px; border-radius: 14px; background: #eef2ff; margin-bottom: 22px; }
+    .score-num { font-size: 48px; font-weight: 800; color: var(--primary); line-height: 1.1; }
+    .stats { display: flex; justify-content: center; gap: 20px; margin-top: 12px; font-size: 14px; font-weight: 600; }
+    .review-item { border: 1px solid var(--border); border-radius: 12px; padding: 14px; margin-bottom: 12px; font-size: 14px; }
+    .review-item.ok { border-left: 5px solid var(--success); }
+    .review-item.bad { border-left: 5px solid var(--danger); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- MÀN HÌNH CÀI ĐẶT -->
+    <div id="setup-screen" class="card">
+      <h1>Quizizz Ôn Tập ATBM HTTT</h1>
+      <p class="subtitle">Chọn chương, chế độ làm bài và thời gian. Khi chọn nhiều chương, hệ thống tự trộn câu và mặc định 30 câu/đề (có thể chỉnh lại).</p>
+
+      <div class="section">
+        <div class="section-title">1. Chọn chương muốn ôn</div>
+        <div class="chips" id="chapter-list">
+          <label class="chip"><input type="checkbox" value="1" checked /> Chương 1</label>
+          <label class="chip"><input type="checkbox" value="2" checked /> Chương 2</label>
+          <label class="chip"><input type="checkbox" value="3" checked /> Chương 3</label>
+          <label class="chip"><input type="checkbox" value="4" checked /> Chương 4</label>
+          <label class="chip"><input type="checkbox" value="5" checked /> Chương 5</label>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">2. Chế độ làm bài</div>
+        <div class="chips">
+          <label class="chip">
+            <input type="radio" name="mode" value="instant" checked />
+            <strong>Quizizz:</strong>&nbsp;Hiện đáp án ngay sau khi chọn (bấm lại chỉ để xem lại)
+          </label>
+          <label class="chip">
+            <input type="radio" name="mode" value="exam" />
+            <strong>Thi thử:</strong>&nbsp;Làm hết mới chấm (cho chọn lại đáp án)
+          </label>
+        </div>
+      </div>
+
+      <div class="section grid-2">
+        <div>
+          <div class="section-title">3. Thời gian làm bài</div>
+          <select id="time-limit">
+            <option value="0">Không giới hạn</option>
+            <option value="5">5 phút</option>
+            <option value="10">10 phút</option>
+            <option value="15">15 phút</option>
+            <option value="30" selected>30 phút</option>
+            <option value="45">45 phút</option>
+            <option value="60">60 phút</option>
+          </select>
+        </div>
+        <div>
+          <div class="section-title">4. Số lượng câu hỏi (0 = Tất cả)</div>
+          <input type="number" id="question-count" min="0" value="30" />
+        </div>
+      </div>
+
+      <button class="btn btn-primary" onclick="startQuiz()">Bắt đầu làm bài</button>
+    </div>
+
+    <!-- MÀN HÌNH LÀM BÀI -->
+    <div id="quiz-screen" class="card hidden">
+      <div class="quiz-header">
+        <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+          <span class="badge" id="q-progress">Câu 1/30</span>
+          <span class="badge" id="q-chapter">Chương 1</span>
+          <button class="btn btn-flag" id="btn-flag" onclick="toggleFlag()">☆ Đánh dấu chưa chắc</button>
+        </div>
+        <div id="timer-display" class="timer hidden">30:00</div>
+      </div>
+      <div class="progress-wrap"><div id="progress-bar" class="progress-bar"></div></div>
+
+      <div id="question-text" class="question-text"></div>
+      <div id="options-box" class="options"></div>
+
+      <div class="nav-row">
+        <button class="btn btn-outline" id="btn-prev" onclick="prevQuestion()">← Câu trước</button>
+        <div style="display:flex; gap:10px;">
+          <button class="btn btn-danger" onclick="finishQuiz()">Nộp bài</button>
+          <button class="btn btn-primary" style="width:auto;" id="btn-next" onclick="nextQuestion()">Câu tiếp →</button>
+        </div>
+      </div>
+
+      <!-- BẢNG DANH SÁCH CÂU HỎI PHÍA DƯỚI -->
+      <div class="palette-card">
+        <div class="palette-header">
+          <strong id="palette-title">Danh sách câu hỏi (bấm để chuyển nhanh / chọn lại)</strong>
+          <div class="legend">
+            <span><i class="dot" style="background:#eef2ff;border:1px solid #6366f1;"></i> Đã làm</span>
+            <span><i class="dot" style="background:#dcfce7;border:1px solid #16a34a;"></i> Đúng</span>
+            <span><i class="dot" style="background:#fee2e2;border:1px solid #dc2626;"></i> Sai</span>
+            <span><i class="dot" style="background:#fef3c7;border:1px solid #d97706;"></i> Chưa chắc (★)</span>
+          </div>
+        </div>
+        <div id="question-palette" class="palette-grid"></div>
+      </div>
+    </div>
+
+    <!-- MÀN HÌNH KẾT QUẢ -->
+    <div id="result-screen" class="card hidden">
+      <div class="score-box">
+        <div style="font-size:14px; font-weight:600; color:var(--muted);">ĐIỂM CỦA BẠN (THANG 10)</div>
+        <div class="score-num" id="score-10">0.00</div>
+        <div class="stats">
+          <span style="color:var(--success);" id="stat-correct">Đúng: 0</span>
+          <span style="color:var(--danger);" id="stat-wrong">Sai: 0</span>
+          <span style="color:var(--muted);" id="stat-skip">Bỏ trống: 0</span>
+          <span style="color:var(--warn);" id="stat-flagged">Chưa chắc: 0</span>
+        </div>
+      </div>
+
+      <div style="display:flex; gap:12px; margin-bottom:20px;">
+        <button class="btn btn-primary" onclick="restartQuiz()">Làm lại đề khác</button>
+      </div>
+
+      <div class="section-title">Chi tiết bài làm</div>
+      <div id="review-list"></div>
+    </div>
+  </div>
+
+  <script>
+    let allQuestions = [];
+    let quizQuestions = [];
+    let userAnswers = {};
+    let flaggedQuestions = new Set();
+    let currentIndex = 0;
+    let mode = 'instant';
+    let timerInterval = null;
+    let remainingSeconds = 0;
+    const LETTERS = ['A', 'B', 'C', 'D'];
+
+    // Tải câu hỏi từ Python Flask API
+    fetch('/api/questions')
+      .then(res => res.json())
+      .then(data => { allQuestions = data; })
+      .catch(() => alert('Không tải được danh sách câu hỏi từ server Python!'));
+
+    // Tự động đặt mặc định 30 câu nếu chọn nhiều hơn 1 chương
+    document.querySelectorAll('#chapter-list input').forEach(cb => {
+      cb.addEventListener('change', () => {
+        const countChecked = document.querySelectorAll('#chapter-list input:checked').length;
+        const countInput = document.getElementById('question-count');
+        if (countChecked > 1) {
+          countInput.value = 30;
+        } else {
+          countInput.value = 0;
+        }
+      });
+    });
+
+    function shuffle(arr) {
+      const a = [...arr];
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function startQuiz() {
+      const selectedChapters = [...document.querySelectorAll('#chapter-list input:checked')].map(el => Number(el.value));
+      if (selectedChapters.length === 0) return alert('Vui lòng chọn ít nhất 1 chương!');
+
+      let filtered = allQuestions.filter(q => selectedChapters.includes(q.chapter));
+      if (filtered.length === 0) return alert('Không có câu hỏi nào thuộc chương đã chọn!');
+
+      // Xáo trộn toàn bộ câu hỏi của các chương đã chọn
+      filtered = shuffle(filtered);
+
+      const count = Number(document.getElementById('question-count').value);
+      if (count > 0 && count < filtered.length) {
+        filtered = filtered.slice(0, count);
+      }
+
+      // Xáo trộn đáp án từng câu nhưng vẫn nhớ vị trí đáp án đúng
+      quizQuestions = filtered.map(q => {
+        const indexed = q.options.map((text, idx) => ({ text, isCorrect: idx === q.answer }));
+        const shuffledOpts = shuffle(indexed);
+        return {
+          ...q,
+          options: shuffledOpts.map(o => o.text),
+          answer: shuffledOpts.findIndex(o => o.isCorrect)
+        };
+      });
+
+      mode = document.querySelector('input[name="mode"]:checked').value;
+      userAnswers = {};
+      flaggedQuestions = new Set();
+      currentIndex = 0;
+
+      document.getElementById('palette-title').textContent =
+        mode === 'instant'
+          ? 'Danh sách câu hỏi (bấm để xem lại)'
+          : 'Danh sách câu hỏi (bấm để chuyển nhanh / chọn lại)';
+
+      // Cài đặt đồng hồ đếm ngược
+      const mins = Number(document.getElementById('time-limit').value);
+      clearInterval(timerInterval);
+      const timerEl = document.getElementById('timer-display');
+      if (mins > 0) {
+        remainingSeconds = mins * 60;
+        timerEl.classList.remove('hidden', 'danger');
+        updateTimerText();
+        timerInterval = setInterval(() => {
+          remainingSeconds--;
+          updateTimerText();
+          if (remainingSeconds <= 60) timerEl.classList.add('danger');
+          if (remainingSeconds <= 0) {
+            clearInterval(timerInterval);
+            alert('Hết giờ làm bài! Hệ thống sẽ tự động nộp bài.');
+            finishQuiz();
+          }
+        }, 1000);
+      } else {
+        timerEl.classList.add('hidden');
+      }
+
+      document.getElementById('setup-screen').classList.add('hidden');
+      document.getElementById('result-screen').classList.add('hidden');
+      document.getElementById('quiz-screen').classList.remove('hidden');
+      renderQuestion();
+    }
+
+    function updateTimerText() {
+      const m = Math.floor(remainingSeconds / 60).toString().padStart(2, '0');
+      const s = (remainingSeconds % 60).toString().padStart(2, '0');
+      document.getElementById('timer-display').textContent = `${m}:${s}`;
+    }
+
+    function toggleFlag() {
+      if (flaggedQuestions.has(currentIndex)) {
+        flaggedQuestions.delete(currentIndex);
+      } else {
+        flaggedQuestions.add(currentIndex);
+      }
+      updateFlagButton();
+      renderPalette();
+    }
+
+    function updateFlagButton() {
+      const btn = document.getElementById('btn-flag');
+      if (flaggedQuestions.has(currentIndex)) {
+        btn.classList.add('active');
+        btn.textContent = '★ Đã đánh dấu chưa chắc';
+      } else {
+        btn.classList.remove('active');
+        btn.textContent = '☆ Đánh dấu chưa chắc';
+      }
+    }
+
+    function renderPalette() {
+      const palette = document.getElementById('question-palette');
+      palette.innerHTML = '';
+
+      quizQuestions.forEach((q, idx) => {
+        const btn = document.createElement('button');
+        btn.className = 'p-btn';
+        btn.textContent = idx + 1;
+
+        if (idx === currentIndex) btn.classList.add('current');
+
+        const chosen = userAnswers[idx];
+        if (chosen !== undefined) {
+          if (mode === 'instant') {
+            btn.classList.add(chosen === q.answer ? 'ok' : 'bad');
+          } else {
+            btn.classList.add('answered');
+          }
+        }
+
+        if (flaggedQuestions.has(idx)) {
+          btn.classList.add('flagged');
+        }
+
+        btn.onclick = () => {
+          currentIndex = idx;
+          renderQuestion();
+        };
+        palette.appendChild(btn);
+      });
+    }
+
+    function renderQuestion() {
+      const q = quizQuestions[currentIndex];
+      const total = quizQuestions.length;
+      document.getElementById('q-progress').textContent = `Câu ${currentIndex + 1}/${total}`;
+      document.getElementById('q-chapter').textContent = `Chương ${q.chapter}`;
+      document.getElementById('progress-bar').style.width = `${((currentIndex + 1) / total) * 100}%`;
+      document.getElementById('question-text').textContent = q.question;
+
+      const box = document.getElementById('options-box');
+      box.innerHTML = '';
+      const chosen = userAnswers[currentIndex];
+      const locked = mode === 'instant' && chosen !== undefined;
+
+      q.options.forEach((opt, idx) => {
+        const btn = document.createElement('button');
+        btn.className = 'option';
+        if (locked) {
+          btn.classList.add('disabled');
+          if (idx === q.answer) btn.classList.add('correct');
+          else if (idx === chosen) btn.classList.add('wrong');
+        } else if (idx === chosen) {
+          btn.classList.add('selected');
+        }
+
+        btn.innerHTML = `<span class="opt-key">${LETTERS[idx]}</span><span>${opt}</span>`;
+        btn.onclick = () => {
+          if (locked) return;
+          userAnswers[currentIndex] = idx;
+          renderQuestion();
+        };
+        box.appendChild(btn);
+      });
+
+      document.getElementById('btn-prev').disabled = currentIndex === 0;
+      document.getElementById('btn-next').textContent = currentIndex === total - 1 ? 'Nộp bài' : 'Câu tiếp →';
+
+      updateFlagButton();
+      renderPalette();
+    }
+
+    function prevQuestion() {
+      if (currentIndex > 0) {
+        currentIndex--;
+        renderQuestion();
+      }
+    }
+
+    function nextQuestion() {
+      if (currentIndex < quizQuestions.length - 1) {
+        currentIndex++;
+        renderQuestion();
+      } else {
+        finishQuiz();
+      }
+    }
+
+    function finishQuiz() {
+      clearInterval(timerInterval);
+      let correct = 0, wrong = 0, skip = 0;
+      const reviewEl = document.getElementById('review-list');
+      reviewEl.innerHTML = '';
+
+      quizQuestions.forEach((q, i) => {
+        const chosen = userAnswers[i];
+        const isCorrect = chosen === q.answer;
+        const isFlagged = flaggedQuestions.has(i);
+        if (chosen === undefined) skip++;
+        else if (isCorrect) correct++;
+        else wrong++;
+
+        const div = document.createElement('div');
+        div.className = `review-item ${isCorrect ? 'ok' : 'bad'}`;
+        div.innerHTML = `
+          <div>
+            <strong>Câu ${i + 1} (Chương ${q.chapter})${isFlagged ? ' <span style="color:#d97706;">★ Chưa chắc</span>' : ''}:</strong>
+            ${q.question}
+          </div>
+          <div style="margin-top:6px;">
+            Bạn chọn: <strong>${chosen !== undefined ? LETTERS[chosen] + '. ' + q.options[chosen] : 'Chưa trả lời'}</strong><br/>
+            Đáp án đúng: <strong style="color:var(--success);">${LETTERS[q.answer]}. ${q.options[q.answer]}</strong>
+          </div>
+        `;
+        reviewEl.appendChild(div);
+      });
+
+      const score10 = ((correct / quizQuestions.length) * 10).toFixed(2);
+      document.getElementById('score-10').textContent = score10;
+      document.getElementById('stat-correct').textContent = `Đúng: ${correct}`;
+      document.getElementById('stat-wrong').textContent = `Sai: ${wrong}`;
+      document.getElementById('stat-skip').textContent = `Bỏ trống: ${skip}`;
+      document.getElementById('stat-flagged').textContent = `Chưa chắc: ${flaggedQuestions.size}`;
+
+      document.getElementById('quiz-screen').classList.add('hidden');
+      document.getElementById('result-screen').classList.remove('hidden');
+    }
+
+    function restartQuiz() {
+      document.getElementById('result-screen').classList.add('hidden');
+      document.getElementById('setup-screen').classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>
