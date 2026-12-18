@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Quizizz Ôn Tập ATBM HTTT</title>
+  <title>Ôn Tập Trắc Nghiệm</title>
   <style>
     :root {
       --bg: #f4f6fb;
@@ -103,7 +103,7 @@
 
     .score-box { text-align: center; padding: 20px; border-radius: 14px; background: #eef2ff; margin-bottom: 22px; }
     .score-num { font-size: 48px; font-weight: 800; color: var(--primary); line-height: 1.1; }
-    .stats { display: flex; justify-content: center; gap: 20px; margin-top: 12px; font-size: 14px; font-weight: 600; }
+    .stats { display: flex; justify-content: center; gap: 20px; margin-top: 12px; font-size: 14px; font-weight: 600; flex-wrap: wrap; }
     .review-item { border: 1px solid var(--border); border-radius: 12px; padding: 14px; margin-bottom: 12px; font-size: 14px; }
     .review-item.ok { border-left: 5px solid var(--success); }
     .review-item.bad { border-left: 5px solid var(--danger); }
@@ -113,18 +113,19 @@
   <div class="container">
     <!-- MÀN HÌNH CÀI ĐẶT -->
     <div id="setup-screen" class="card">
-      <h1>Quizizz Ôn Tập ATBM HTTT</h1>
-      <p class="subtitle">Chọn chương, chế độ làm bài và thời gian. Khi chọn nhiều chương, hệ thống tự trộn câu và mặc định 30 câu/đề (có thể chỉnh lại).</p>
+      <h1 id="main-title">Ôn Tập Trắc Nghiệm</h1>
+
+      <div class="section">
+        <div class="section-title">0. Chọn môn học</div>
+        <select id="subject-select" onchange="loadSubjectQuestions()">
+          <option value="atbm" selected>An toàn bảo mật HTTT (240 câu)</option>
+          <option value="qtrrtc">Quản trị rủi ro tài chính (100 câu)</option>
+        </select>
+      </div>
 
       <div class="section">
         <div class="section-title">1. Chọn chương muốn ôn</div>
-        <div class="chips" id="chapter-list">
-          <label class="chip"><input type="checkbox" value="1" checked /> Chương 1</label>
-          <label class="chip"><input type="checkbox" value="2" checked /> Chương 2</label>
-          <label class="chip"><input type="checkbox" value="3" checked /> Chương 3</label>
-          <label class="chip"><input type="checkbox" value="4" checked /> Chương 4</label>
-          <label class="chip"><input type="checkbox" value="5" checked /> Chương 5</label>
-        </div>
+        <div class="chips" id="chapter-list"></div>
       </div>
 
       <div class="section">
@@ -234,24 +235,67 @@
     let remainingSeconds = 0;
     const LETTERS = ['A', 'B', 'C', 'D'];
 
-    // Tải câu hỏi từ Python Flask API
-    fetch('/api/questions')
-      .then(res => res.json())
-      .then(data => { allQuestions = data; })
-      .catch(() => alert('Không tải được danh sách câu hỏi từ server Python!'));
+    const CHAPTER_CONFIG = {
+      atbm: {
+        title: 'Quizizz Ôn Tập ATBM HTTT',
+        chapters: [
+          { value: 1, label: 'Chương 1' },
+          { value: 2, label: 'Chương 2' },
+          { value: 3, label: 'Chương 3' },
+          { value: 4, label: 'Chương 4' },
+          { value: 5, label: 'Chương 5' }
+        ]
+      },
+      qtrrtc: {
+        title: 'Ôn Tập Quản Trị Rủi Ro Tài Chính',
+        chapters: [
+          { value: 0, label: 'Đề tổng hợp' },
+          { value: 1, label: 'Chương 1' },
+          { value: 2, label: 'Chương 2' },
+          { value: 3, label: 'Chương 3' },
+          { value: 4, label: 'Chương 4' },
+          { value: 5, label: 'Chương 5' },
+          { value: 6, label: 'Chương 6' },
+          { value: 7, label: 'Chương 7' }
+        ]
+      }
+    };
 
-    // Tự động đặt mặc định 30 câu nếu chọn nhiều hơn 1 chương
-    document.querySelectorAll('#chapter-list input').forEach(cb => {
-      cb.addEventListener('change', () => {
-        const countChecked = document.querySelectorAll('#chapter-list input:checked').length;
-        const countInput = document.getElementById('question-count');
-        if (countChecked > 1) {
-          countInput.value = 30;
-        } else {
-          countInput.value = 0;
-        }
+    function formatChapterLabel(chapterVal) {
+      return chapterVal === 0 ? 'Đề tổng hợp' : `Chương ${chapterVal}`;
+    }
+
+    function renderChapterCheckboxes(subject) {
+      const container = document.getElementById('chapter-list');
+      container.innerHTML = '';
+      const cfg = CHAPTER_CONFIG[subject];
+      document.getElementById('main-title').textContent = cfg.title;
+
+      cfg.chapters.forEach(ch => {
+        const label = document.createElement('label');
+        label.className = 'chip';
+        label.innerHTML = `<input type="checkbox" value="${ch.value}" checked /> ${ch.label}`;
+        label.querySelector('input').addEventListener('change', () => {
+          const countChecked = document.querySelectorAll('#chapter-list input:checked').length;
+          document.getElementById('question-count').value = countChecked > 1 ? 30 : 0;
+        });
+        container.appendChild(label);
       });
-    });
+
+      document.getElementById('question-count').value = 30;
+    }
+
+    function loadSubjectQuestions() {
+      const subject = document.getElementById('subject-select').value;
+      renderChapterCheckboxes(subject);
+      fetch(`/api/questions?subject=${subject}`)
+        .then(res => res.json())
+        .then(data => { allQuestions = data; })
+        .catch(() => alert('Không tải được danh sách câu hỏi từ server Python!'));
+    }
+
+    // Tải môn mặc định khi mở web
+    loadSubjectQuestions();
 
     function shuffle(arr) {
       const a = [...arr];
@@ -389,7 +433,7 @@
       const q = quizQuestions[currentIndex];
       const total = quizQuestions.length;
       document.getElementById('q-progress').textContent = `Câu ${currentIndex + 1}/${total}`;
-      document.getElementById('q-chapter').textContent = `Chương ${q.chapter}`;
+      document.getElementById('q-chapter').textContent = formatChapterLabel(q.chapter);
       document.getElementById('progress-bar').style.width = `${((currentIndex + 1) / total) * 100}%`;
       document.getElementById('question-text').textContent = q.question;
 
@@ -459,7 +503,7 @@
         div.className = `review-item ${isCorrect ? 'ok' : 'bad'}`;
         div.innerHTML = `
           <div>
-            <strong>Câu ${i + 1} (Chương ${q.chapter})${isFlagged ? ' <span style="color:#d97706;">★ Chưa chắc</span>' : ''}:</strong>
+            <strong>Câu ${i + 1} (${formatChapterLabel(q.chapter)})${isFlagged ? ' <span style="color:#d97706;">★ Chưa chắc</span>' : ''}:</strong>
             ${q.question}
           </div>
           <div style="margin-top:6px;">

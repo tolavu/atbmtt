@@ -1,0 +1,1202 @@
+[
+  {
+    "id": 1,
+    "chapter": 0,
+    "question": "Rủi ro tài chính trong doanh nghiệp có thể phát sinh từ nhiều yếu tố, tuy nhiên, yếu tố nào dưới đây không phải là một dạng của rủi ro tài chính nếu chỉ xét trong phạm vi ảnh hưởng của các yếu tố tài chính và thị trường?",
+    "options": [
+      "Nguy cơ tổn thất từ sự biến động giá trị tài sản, chẳng hạn như chứng khoán, tài sản cố định hoặc hàng tồn kho.",
+      "Nguy cơ giảm sút vốn chủ sở hữu do các quyết định kinh doanh kém, dẫn đến giảm khả năng sinh lợi trong dài hạn.",
+      "Nguy cơ phát sinh chi phí tài chính lớn hơn dự kiến, như chi phí lãi vay tăng do thay đổi lãi suất hoặc cấu trúc nợ.",
+      "Nguy cơ mất mát tài chính do thay đổi trong chính sách thuế hoặc các yếu tố vĩ mô không liên quan trực tiếp đến thị trường tài chính."
+    ],
+    "answer": 1
+  },
+  {
+    "id": 2,
+    "chapter": 0,
+    "question": "Để đo lường rủi ro tài chính của một danh mục đầu tư, chỉ số nào dưới đây thường được sử dụng?",
+    "options": [
+      "Tỷ lệ lợi nhuận trung bình.",
+      "Độ lệch chuẩn (Standard Deviation) của lợi nhuận.",
+      "Tỷ lệ nợ trên vốn chủ sở hữu (Debt-to-Equity Ratio).",
+      "Tỷ lệ thanh toán nợ (Debt Service Coverage Ratio)."
+    ],
+    "answer": 1
+  },
+  {
+    "id": 3,
+    "chapter": 0,
+    "question": "Rủi ro tín dụng trong quản trị rủi ro tài chính là gì?",
+    "options": [
+      "Nguy cơ mất mát do khách hàng không thanh toán đúng hạn các khoản vay hoặc nợ.",
+      "Nguy cơ giảm giá trị tài sản do biến động trên thị trường chứng khoán.",
+      "Nguy cơ mất vốn khi tỷ giá hối đoái thay đổi.",
+      "Nguy cơ phá sản do lãi suất vay quá cao."
+    ],
+    "answer": 0
+  },
+  {
+    "id": 4,
+    "chapter": 0,
+    "question": "Rủi ro lãi suất trong quản trị rủi ro tài chính có thể gây ra tác động tiêu cực đến giá trị của một danh mục đầu tư khi:",
+    "options": [
+      "Lãi suất giảm, làm tăng giá trị các khoản đầu tư trái phiếu và tài sản cố định.",
+      "Lãi suất tăng, làm giảm giá trị các khoản đầu tư trái phiếu và tài sản dài hạn.",
+      "Lãi suất giảm, làm giảm giá trị các khoản vay ngắn hạn và dài hạn.",
+      "Lãi suất không thay đổi, làm tăng rủi ro thanh khoản trong danh mục đầu tư."
+    ],
+    "answer": 1
+  },
+  {
+    "id": 5,
+    "chapter": 0,
+    "question": "Dấu hiệu nào dưới đây không phải là biểu hiện của rủi ro thanh khoản trong doanh nghiệp?",
+    "options": [
+      "Doanh nghiệp không thể thanh toán các khoản nợ ngắn hạn đúng hạn dù có lợi nhuận hoạt động ổn định.",
+      "Tỷ lệ nợ dài hạn trên tổng tài sản tăng đột biến trong khi dòng tiền từ hoạt động kinh doanh giảm sút.",
+      "Công ty có tài sản tiền mặt dư thừa nhưng không có khả năng huy động vốn để trả nợ khi cần thiết.",
+      "Doanh nghiệp gặp khó khăn trong việc chuyển đổi tài sản không thanh khoản (như bất động sản) thành tiền mặt để đáp ứng các nghĩa vụ tài chính."
+    ],
+    "answer": 2
+  },
+  {
+    "id": 6,
+    "chapter": 0,
+    "question": "Rủi ro tài chính trong doanh nghiệp có thể xuất phát từ yếu tố nào dưới đây?",
+    "options": [
+      "Biến động giá trị tài sản do thay đổi nhu cầu và cung cấp trên thị trường.",
+      "Khả năng không thể huy động vốn từ các nhà đầu tư hoặc vay vốn từ ngân hàng.",
+      "Thay đổi trong chính sách thuế của chính phủ có thể làm tăng chi phí hoạt động.",
+      "Tất cả các yếu tố trên đều có thể gây ra rủi ro tài chính."
+    ],
+    "answer": 3
+  },
+  {
+    "id": 7,
+    "chapter": 0,
+    "question": "Để đánh giá khả năng thanh toán các nghĩa vụ tài chính trong ngắn hạn của doanh nghiệp, chỉ số nào dưới đây là quan trọng nhất?",
+    "options": [
+      "Tỷ lệ thanh toán nợ (Debt Service Coverage Ratio).",
+      "Tỷ lệ lợi nhuận ròng (Net Profit Margin).",
+      "Tỷ lệ thanh khoản nhanh (Quick Ratio).",
+      "Tỷ lệ vốn chủ sở hữu (Equity Ratio)."
+    ],
+    "answer": 2
+  },
+  {
+    "id": 8,
+    "chapter": 0,
+    "question": "Khi lãi suất tăng, tác động nào dưới đây có thể ảnh hưởng tiêu cực đến các doanh nghiệp có khoản vay nợ lớn?",
+    "options": [
+      "Giảm chi phí tài chính do chi phí vay giảm.",
+      "Tăng chi phí lãi vay, làm giảm lợi nhuận và khả năng sinh lời.",
+      "Tăng giá trị tài sản cố định do các khoản đầu tư dài hạn sinh lời cao hơn.",
+      "Tăng lợi nhuận nhờ chi phí lãi vay giảm và tăng trưởng doanh thu."
+    ],
+    "answer": 1
+  },
+  {
+    "id": 9,
+    "chapter": 0,
+    "question": "Trong việc quản lý rủi ro tín dụng, công cụ nào dưới đây có thể giúp doanh nghiệp giảm thiểu rủi ro liên quan đến khả năng thanh toán của khách hàng?",
+    "options": [
+      "Tăng trưởng doanh thu qua các hình thức tín dụng thương mại.",
+      "Đánh giá khả năng tín dụng của khách hàng và áp dụng các điều khoản tín dụng chặt chẽ.",
+      "Mua bảo hiểm tín dụng từ các công ty bảo hiểm.",
+      "Duy trì tỷ lệ nợ cao để giảm chi phí vay."
+    ],
+    "answer": 1
+  },
+  {
+    "id": 10,
+    "chapter": 0,
+    "question": "Khi doanh nghiệp sử dụng các công cụ phái sinh để phòng ngừa rủi ro, yếu tố nào dưới đây là một ưu điểm quan trọng của chiến lược này?",
+    "options": [
+      "Cung cấp một cách để đảm bảo lợi nhuận ngắn hạn.",
+      "Giúp giảm thiểu tác động của sự biến động không lường trước được của giá trị tài sản hoặc chi phí tài chính.",
+      "Tăng mức độ rủi ro trong các giao dịch tài chính.",
+      "Cải thiện khả năng thanh khoản mà không cần phải huy động vốn."
+    ],
+    "answer": 1
+  },
+  {
+    "id": 11,
+    "chapter": 1,
+    "question": "Đứng trên góc độ của một doanh nghiệp, rủi ro có thể chia thành các loại nào:",
+    "options": [
+      "Rủi ro tỷ giá, rủi ro lãi suất, rủi ro tín dụng",
+      "Rủi ro cạnh tranh, rủi ro kinh tế, rủi ro pháp lý",
+      "Rủi ro kinh doanh, rủi ro hoạt động, rủi ro tài chính",
+      "Rủi ro đầu tư, rủi ro tài chính, rủi ro chiến lược"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 12,
+    "chapter": 1,
+    "question": "Quy trình quản trị rủi ro tài chính:",
+    "options": [
+      "Thăm dò, xác định, đánh giá, xử lý",
+      "Phân tích, đánh giá, thông báo, xử lý",
+      "Nhận dạng, đo lường, kiểm soát, xử lý",
+      "Thăm dò, phân tích, đánh giá, xử lý"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 13,
+    "chapter": 1,
+    "question": "Mục tiêu chính của quản trị rủi ro tài chính là gì?",
+    "options": [
+      "Tối đa hóa lợi nhuận",
+      "Cân bằng giữa lợi ích và tổn thất",
+      "Giảm thiểu rủi ro hoàn toàn",
+      "Tăng cường vốn đầu tư"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 14,
+    "chapter": 1,
+    "question": "Một trong những chuẩn mực quốc tế về quản trị rủi ro tài chính là:",
+    "options": [
+      "COSO ERM 2004",
+      "ISO 9001:2015",
+      "BS 8001:2016",
+      "FERMA 2001"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 15,
+    "chapter": 1,
+    "question": "Nhận định nào sau đây là đúng?",
+    "options": [
+      "Rủi ro tài chính đều xảy ra với mọi doanh nghiệp nên mức độ rủi ro là hoàn toàn giống nhau.",
+      "Rủi ro tài chính đều xảy ra với mọi doanh nghiệp nhưng mức độ rủi ro là khác nhau.",
+      "Rủi ro tài chính chỉ xảy ra với các định chế tài chính trung gian mà không liên quan gì đến doanh nghiệp.",
+      "Rủi ro tài chính đều xảy ra với mọi doanh nghiệp nên mức độ rủi ro là hoàn toàn giống nhau và khả năng chấp nhận rủi ro cũng như nhau."
+    ],
+    "answer": 1
+  },
+  {
+    "id": 16,
+    "chapter": 2,
+    "question": "Rủi ro thị trường là gì?",
+    "options": [
+      "Rủi ro do không thanh toán",
+      "Rủi ro do biến động giá của các yếu tố thị trường",
+      "Rủi ro do sự thay đổi của lãi suất",
+      "Rủi ro do sai sót trong báo cáo tài chính"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 17,
+    "chapter": 2,
+    "question": "Độ biến động của thị trường được đo lường bằng đại lượng nào trong toán học?",
+    "options": [
+      "Phương sai.",
+      "Trung bình.",
+      "Trung vị.",
+      "Mốt."
+    ],
+    "answer": 0
+  },
+  {
+    "id": 18,
+    "chapter": 2,
+    "question": "Giá trị chịu rủi ro (VaR) được định nghĩa là gì?",
+    "options": [
+      "Khoản lỗ tối đa mà danh mục đầu tư có thể gánh chịu",
+      "Khoản lỗ tiềm năng mà danh mục đầu tư có thể phải gánh chịu với mức độ tin cậy nhất định",
+      "Khoản lãi dự kiến từ đầu tư",
+      "Khoản lỗ thực tế trong quá khứ"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 19,
+    "chapter": 2,
+    "question": "Cách tính VaR như thế nào?",
+    "options": [
+      "Phương pháp lịch sử",
+      "Phương pháp tham số",
+      "Phương pháp Monte Carlo",
+      "Tất cả các đáp án trên"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 20,
+    "chapter": 2,
+    "question": "Rủi ro nào không được đề cập trong khung pháp lý về quản trị rủi ro thị trường?",
+    "options": [
+      "Rủi ro tín dụng",
+      "Rủi ro hàng hóa",
+      "Rủi ro lãi suất",
+      "Rủi ro chính trị"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 21,
+    "chapter": 3,
+    "question": "Rủi ro tín dụng là gì?",
+    "options": [
+      "Rủi ro do biến động thị trường",
+      "Rủi ro không nhận được thanh toán từ bên vay",
+      "Rủi ro do thay đổi lãi suất",
+      "Rủi ro do giá trị tài sản giảm"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 22,
+    "chapter": 3,
+    "question": "Khi nào rủi ro tín dụng thường xảy ra?",
+    "options": [
+      "Khi doanh nghiệp đầu tư vào bất động sản",
+      "Khi bên vay không thanh toán đúng hạn",
+      "Khi lãi suất tăng",
+      "Khi có biến động giá hàng hóa"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 23,
+    "chapter": 3,
+    "question": "Loại rủi ro lớn nhất trong ngân hàng là:",
+    "options": [
+      "Rủi ro lãi suất",
+      "Rủi ro tín dụng",
+      "Rủi ro thanh khoản",
+      "Rủi ro tỷ giá"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 24,
+    "chapter": 3,
+    "question": "Rủi ro tín dụng xảy ra gây ảnh hưởng cho:",
+    "options": [
+      "Ngân hàng, hệ thống ngân hàng, khách hàng và nền kinh tế",
+      "Ngân hàng và khách hàng",
+      "Ngân hàng và nền kinh tế",
+      "Ngân hàng, khách hàng và nền kinh tế"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 25,
+    "chapter": 3,
+    "question": "Nguyên nhân gây ra rủi ro tín dụng nào bên dưới mà ngân hàng khó lường nhất:",
+    "options": [
+      "Cho vay không có tài sản đảm bảo.",
+      "Ngân hàng cho vay tràn lan.",
+      "Môi trường chính trị không ổn định.",
+      "Lựa chọn khách hàng cho vay không chặt chẽ"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 26,
+    "chapter": 3,
+    "question": "Hình thức xử lý rủi ro tín dụng thông qua thị trường không sử dụng biện pháp:",
+    "options": [
+      "Bán nợ",
+      "Khởi kiện.",
+      "Cơ cấu lại thời hạn trả nợ.",
+      "Phát mại tài sản bảo đảm."
+    ],
+    "answer": 1
+  },
+  {
+    "id": 27,
+    "chapter": 3,
+    "question": "Rủi ro tín dụng xảy ra là do:",
+    "options": [
+      "Doanh nghiệp không tuân thủ các cam kết trả nợ",
+      "Doanh nghiệp cố tình cung cấp báo cáo tài chính sai lệch cho ngân hàng",
+      "Còn tùy thuộc vào hoàn cảnh thực tế mới khẳng định được",
+      "Doanh nghiệp kinh doanh yếu kém làm khả năng thanh toán giảm"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 28,
+    "chapter": 3,
+    "question": "Rủi ro hạ cấp (downgrading risk) xảy ra khi:",
+    "options": [
+      "Khách nợ không trả đúng hạn",
+      "Tỷ lệ lãi suất tăng",
+      "Các khoản đầu tư thất bại",
+      "Xếp hạng tín dụng của khách hàng bị giảm"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 29,
+    "chapter": 3,
+    "question": "Một biện pháp phòng ngừa rủi ro tín dụng cho doanh nghiệp là gì?",
+    "options": [
+      "Giảm chi phí sản xuất",
+      "Quản lý chính sách bán chịu hiệu quả",
+      "Tăng vốn điều lệ",
+      "Mua cổ phiếu của ngân hàng"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 30,
+    "chapter": 3,
+    "question": "Công cụ phòng ngừa rủi ro tín dụng phổ biến là gì?",
+    "options": [
+      "Hợp đồng tương lai",
+      "Hợp đồng kỳ hạn",
+      "Hợp đồng hoán đổi",
+      "Bao thanh toán"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 31,
+    "chapter": 3,
+    "question": "Bao thanh toán trong nước là gì?",
+    "options": [
+      "Dịch vụ bảo hiểm cho hàng hóa xuất khẩu",
+      "Dịch vụ phát sinh trong quan hệ bán chịu hàng hóa",
+      "Dịch vụ cho vay tín chấp",
+      "Dịch vụ đầu tư tài chính"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 32,
+    "chapter": 3,
+    "question": "Bao thanh toán xuất khẩu là gì?",
+    "options": [
+      "Dịch vụ liên quan đến việc bảo hiểm cho hàng hóa xuất khẩu",
+      "Các khoản phải trả phát sinh trong quan hệ xuất khẩu hàng hóa và dịch vụ trả chậm giữa doanh nghiệp và khách hàng.",
+      "Dịch vụ cho vay trả trước mặt hàng hóa xuất khẩu trong 90 ngày",
+      "Các khoản phải thu phát sinh trong quan hệ xuất khẩu hàng hóa và dịch vụ trả chậm giữa doanh nghiệp và khách hàng."
+    ],
+    "answer": 3
+  },
+  {
+    "id": 33,
+    "chapter": 3,
+    "question": "Các dịch vụ ngân hàng trong bao thanh toán xuất khẩu không bao gồm:",
+    "options": [
+      "Phân tích nguồn gốc phát sinh rủi ro tín dụng",
+      "Theo dõi thu hồi nợ",
+      "Nhận vốn ứng trước từ ngân hàng",
+      "Bảo hiểm rủi ro tín dụng"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 34,
+    "chapter": 3,
+    "question": "Chỉ số EAD biểu thị cho điều gì?",
+    "options": [
+      "Số tiền gánh chịu khi một khoản vay trở thành mặc định.",
+      "Tổng giá trị tài sản thế chấp cho ngân hàng",
+      "Xếp hạng uy tín của khách hàng",
+      "Số cổ phiếu khách hàng sở hữu"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 35,
+    "chapter": 3,
+    "question": "Tổn thất mặc định (LGD) được tính như thế nào?",
+    "options": [
+      "Khoản vay bị mất đi",
+      "Phần trăm khoản vay bị mất trong trường hợp vỡ nợ",
+      "Tổng số nợ phải thu",
+      "Giá trị tài sản thế chấp"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 36,
+    "chapter": 4,
+    "question": "Rủi ro lãi suất là gì?",
+    "options": [
+      "Rủi ro do biến động giá hàng hóa",
+      "Rủi ro do sự thay đổi trong lãi suất",
+      "Rủi ro do không thanh toán đúng hạn",
+      "Rủi ro từ việc đầu tư vào cổ phiếu"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 37,
+    "chapter": 4,
+    "question": "Rủi ro lãi suất xảy ra khi:",
+    "options": [
+      "Tài sản có và tài sản nợ của ngân hàng có kỳ hạn khác nhau, lãi suất thị trường thay đổi ngoài dự kiến của ngân hàng.",
+      "Tài sản có và tài sản nợ của ngân hàng có kỳ hạn khác nhau, lãi suất thị trường ổn định",
+      "Tài sản có và tài sản nợ của ngân hàng có kỳ hạn khác nhau, lãi suất thị trường thay đổi trong dự kiến của ngân hàng.",
+      "Tài sản có và tài sản nợ của ngân hàng có kỳ hạn bằng nhau, lãi suất thị trường thay đổi ngoài dự kiến của ngân hàng."
+    ],
+    "answer": 0
+  },
+  {
+    "id": 38,
+    "chapter": 4,
+    "question": "Một trong những nguyên nhân gây ra rủi ro lãi suất là do:",
+    "options": [
+      "Ngân hàng sử dụng lãi suất thực trả trong các hợp đồng",
+      "Ngân hàng sử dụng lãi suất cố định trong các hợp đồng",
+      "Ngân hàng sử dụng lãi suất thả nổi trong các hợp đồng",
+      "Ngân hàng sử dụng lãi suất thực trong các hợp đồng"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 39,
+    "chapter": 4,
+    "question": "Rủi ro tái đầu tư xảy ra khi:",
+    "options": [
+      "Lãi suất giảm, làm giảm giá trị tương lai của các khoản đầu tư",
+      "Doanh nghiệp nắm giữ danh mục trái phiếu",
+      "Doanh nghiệp tái đầu tư các khoản tiền từ trái phiếu với lãi suất thấp hơn và tỷ suất đầu tư trái phiếu bị giảm",
+      "Tất cả các đáp án trên"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 40,
+    "chapter": 4,
+    "question": "Rủi ro lãi suất ảnh hưởng đến giá trị tài sản và các khoản nợ như thế nào?",
+    "options": [
+      "Ảnh hưởng theo chiều hướng tăng đồng đều",
+      "Giá trị tài sản và các khoản nợ luôn giữ nguyên",
+      "Ảnh hưởng ngược chiều nhau",
+      "Không có mối quan hệ giữa lãi suất và giá trị thị trường"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 41,
+    "chapter": 4,
+    "question": "Phương pháp nào không phải là phương pháp đo lường rủi ro lãi suất?",
+    "options": [
+      "Tổn thất mặc định (LGD)",
+      "Giá trị hợp lý (VaR)",
+      "Phân tích độ nhạy (Sensitivity Analysis)",
+      "Thời gian (Duration)"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 42,
+    "chapter": 4,
+    "question": "Một doanh nghiệp nên làm gì nếu dự báo lãi suất tăng?",
+    "options": [
+      "Tăng tỷ lệ vay lãi suất cố định.",
+      "Giảm tỷ lệ vay lãi suất cố định.",
+      "Tăng thời hạn đáo hạn của các khoản nợ.",
+      "Tăng tỷ lệ vay ngắn hạn."
+    ],
+    "answer": 0
+  },
+  {
+    "id": 43,
+    "chapter": 4,
+    "question": "Lãi suất dài hạn cao hơn lãi suất ngắn hạn là dạng đường cong lãi suất nào?",
+    "options": [
+      "Dạng đường cong lãi suất phẳng",
+      "Dạng đường cong lãi suất ngược (inverted)",
+      "Dạng đường cong lãi suất bình thường (normal)",
+      "Không phải dạng nào"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 44,
+    "chapter": 4,
+    "question": "Lãi suất ngắn hạn cao hơn lãi suất dài hạn là dạng đường cong lãi suất nào?",
+    "options": [
+      "Dạng đường cong lãi suất phẳng",
+      "Dạng đường cong lãi suất ngược (inverted)",
+      "Dạng đường cong lãi suất bình thường (normal)",
+      "Không phải dạng nào"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 45,
+    "chapter": 4,
+    "question": "Đường cong lãi suất ngược báo hiệu chính sách gì?",
+    "options": [
+      "Chính sách tài khóa mở rộng",
+      "Chính sách tiền tệ mở rộng",
+      "Chính sách tài khóa thắt chặt",
+      "Chính sách tiền tệ thắt chặt."
+    ],
+    "answer": 3
+  },
+  {
+    "id": 46,
+    "chapter": 4,
+    "question": "Đường cong lãi suất phẳng thường thể hiện điều gì?",
+    "options": [
+      "Lãi suất ngắn hạn thấp hơn dài hạn.",
+      "Lãi suất ngắn và dài hạn gần giống nhau.",
+      "Chính sách tiền tệ mở rộng.",
+      "Sự tăng trưởng kinh tế mạnh."
+    ],
+    "answer": 1
+  },
+  {
+    "id": 47,
+    "chapter": 4,
+    "question": "Kỹ thuật tái cấu trúc tài sản và nợ nhằm mục đích gì?",
+    "options": [
+      "Giảm thiểu rủi ro lãi suất đến doanh nghiệp.",
+      "Tăng thời hạn đáo hạn của các khoản nợ.",
+      "Chuyển toàn bộ nợ thành vốn chủ sở hữu.",
+      "Đầu tư toàn bộ tài sản vào trái phiếu ngắn hạn."
+    ],
+    "answer": 0
+  },
+  {
+    "id": 48,
+    "chapter": 4,
+    "question": "Doanh nghiệp vay lãi suất thả nổi sẽ mong lãi suất biến động như thế nào?",
+    "options": [
+      "Lãi suất không đổi",
+      "Lãi suất giảm",
+      "Lãi suất tăng.",
+      "Không quan tâm đến lãi suất"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 49,
+    "chapter": 4,
+    "question": "Doanh nghiệp vay lãi suất cố định thì mong lãi suất biến động như thế nào?",
+    "options": [
+      "Lãi suất không đổi",
+      "Lãi suất giảm",
+      "Lãi suất tăng.",
+      "Không quan tâm đến lãi suất"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 50,
+    "chapter": 4,
+    "question": "Sản phẩm phái sinh nào thường được sử dụng để phòng ngừa rủi ro lãi suất?",
+    "options": [
+      "Hợp đồng kỳ hạn lãi suất",
+      "Hợp đồng giao ngay lãi suất.",
+      "Hợp đồng tín dụng dài hạn.",
+      "Hợp đồng vay nợ không kỳ hạn."
+    ],
+    "answer": 0
+  },
+  {
+    "id": 51,
+    "chapter": 5,
+    "question": "Rủi ro tỷ giá là gì?",
+    "options": [
+      "Sự thay đổi tỷ giá ngoại tệ mà doanh nghiệp có thể dự đoán",
+      "Sự thay đổi tỷ giá ngoại tệ mà doanh nghiệp không thể dự đoán",
+      "Sự thay đổi giá hàng hóa xuất nhập khẩu",
+      "Sự thay đổi lãi suất ngân hàng"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 52,
+    "chapter": 5,
+    "question": "Rủi ro tỷ giá xảy ra trong trường hợp nào?",
+    "options": [
+      "Rủi ro tỷ giá trong hoạt động xuất nhập khẩu",
+      "Rủi ro tỷ giá trong hoạt động tín dụng",
+      "Rủi ro tỷ giá trong hoạt động đầu tư",
+      "Tất cả đáp án trên"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 53,
+    "chapter": 5,
+    "question": "Rủi ro tỷ giá trong hoạt động tín dụng thường xảy ra khi doanh nghiệp:",
+    "options": [
+      "Vay vốn bằng đồng nội tệ",
+      "Vay vốn bằng ngoại tệ",
+      "Thanh toán đúng hạn",
+      "Không có khoản vay nào"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 54,
+    "chapter": 5,
+    "question": "Một trong những nguyên nhân gây ra rủi ro tỷ giá hối đoái:",
+    "options": [
+      "Tỷ giá hối đoái ổn định",
+      "Trạng thái ngoại tệ không cân xứng với nhau",
+      "Sự lên xuống của tỷ giá hối đoái nằm trong dự kiến của ngân hàng",
+      "Tài sản có ngoại tệ bằng tài sản nợ ngoại tệ"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 55,
+    "chapter": 5,
+    "question": "Nguyên nhân chính dẫn đến rủi ro tỷ giá là gì?",
+    "options": [
+      "Sự biến động lãi suất trong nước.",
+      "Trạng thái ngoại tệ mở khi tài sản và nợ ngoại tệ không cân bằng.",
+      "Biến động giá cả hàng hóa quốc tế.",
+      "Sự thay đổi chính sách thuế."
+    ],
+    "answer": 1
+  },
+  {
+    "id": 56,
+    "chapter": 5,
+    "question": "Để loại bỏ hoàn toàn rủi ro tỷ giá, doanh nghiệp có thể:",
+    "options": [
+      "Thanh toán bằng đồng nội tệ",
+      "Không xuất khẩu",
+      "Giảm nợ",
+      "Tăng vốn chủ sở hữu"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 57,
+    "chapter": 5,
+    "question": "Kết quả kinh doanh cuối cùng của doanh nghiệp xuất khẩu phụ thuộc vào yếu tố nào?",
+    "options": [
+      "Thời gian giao hàng.",
+      "Tỷ giá tại thời điểm thanh toán.",
+      "Mức lạm phát trong nước.",
+      "Giá trị hàng hóa xuất khẩu."
+    ],
+    "answer": 1
+  },
+  {
+    "id": 58,
+    "chapter": 5,
+    "question": "Hoạt động FDI phát sinh rủi ro tỷ giá do yếu tố nào?",
+    "options": [
+      "Doanh nghiệp chỉ giao dịch bằng đồng nội tệ.",
+      "Sự thiếu hụt vốn đầu tư trong nước.",
+      "Các khoản thu và chi bằng nhiều đồng tiền khác nhau.",
+      "Chính sách thuế không đồng nhất giữa các quốc gia."
+    ],
+    "answer": 2
+  },
+  {
+    "id": 59,
+    "chapter": 5,
+    "question": "Tại sao doanh nghiệp thường bị hấp dẫn bởi các khoản vay bằng ngoại tệ?",
+    "options": [
+      "Do mức lãi suất ngoại tệ thấp hơn đồng nội tệ.",
+      "Do các ngân hàng luôn ưu tiên cho vay bằng ngoại tệ.",
+      "Do tỷ giá luôn ổn định trong thời gian dài.",
+      "Do khả năng hoàn vốn nhanh hơn."
+    ],
+    "answer": 0
+  },
+  {
+    "id": 60,
+    "chapter": 5,
+    "question": "Rủi ro chính khi vay ngoại tệ là gì?",
+    "options": [
+      "Lãi suất của khoản vay biến động mạnh.",
+      "Doanh thu bị ảnh hưởng bởi chi phí vận hành tăng cao.",
+      "Tài sản của doanh nghiệp giảm giá trị.",
+      "Giá trị đồng ngoại tệ có thể tăng mạnh so với đồng nội tệ khi hoàn trả nợ."
+    ],
+    "answer": 3
+  },
+  {
+    "id": 61,
+    "chapter": 5,
+    "question": "Khoản nợ ngoại tệ có thể trở nên đắt đỏ khi nào?",
+    "options": [
+      "Khi doanh nghiệp chuyển đổi sang đồng nội tệ.",
+      "Khi tỷ giá hối đoái giảm.",
+      "Khi ngoại tệ lên giá mạnh so với nội tệ.",
+      "Khi lãi suất nội tệ tăng cao."
+    ],
+    "answer": 2
+  },
+  {
+    "id": 62,
+    "chapter": 5,
+    "question": "Xác định tổng giá trị dòng tiền thuần của doanh nghiệp theo từng đồng ngoại tệ quan trọng vì lý do gì?",
+    "options": [
+      "Để đánh giá mức độ ảnh hưởng của biến động tỷ giá.",
+      "Để đảm bảo doanh thu cao hơn chi phí vận hành.",
+      "Để giảm thiểu các khoản chi không cần thiết.",
+      "Để tăng lợi nhuận từ giao dịch quốc tế."
+    ],
+    "answer": 0
+  },
+  {
+    "id": 63,
+    "chapter": 5,
+    "question": "Rủi ro tỷ giá càng lớn khi nào?",
+    "options": [
+      "Tỷ giá giao ngay thay đổi thường xuyên.",
+      "Giá trị dòng tiền thuần của doanh nghiệp tăng lên.",
+      "Biến động tỷ giá giữa hai thời điểm ký và thanh toán hợp đồng càng lớn.",
+      "Đồng ngoại tệ giảm giá trị."
+    ],
+    "answer": 2
+  },
+  {
+    "id": 64,
+    "chapter": 5,
+    "question": "Dự báo và đo lường rủi ro tỷ giá, độ lệch chuẩn và hệ số tương quan được tính dựa trên dữ liệu lịch sử có hạn chế gì?",
+    "options": [
+      "Không thể sử dụng để dự báo tương lai.",
+      "Không áp dụng được với các đồng tiền không ổn định.",
+      "Luôn cho kết quả sai lệch khi tỷ giá tăng.",
+      "Chỉ mang tính tham khảo và không đảm bảo chính xác trong tương lai."
+    ],
+    "answer": 3
+  },
+  {
+    "id": 65,
+    "chapter": 5,
+    "question": "Doanh nghiệp có thể loại trừ rủi ro tỷ giá khi sử dụng hợp đồng nào dưới đây?",
+    "options": [
+      "Hợp đồng tương lai.",
+      "Hợp đồng kỳ hạn.",
+      "Hợp đồng hoán đổi.",
+      "Tất cả các đáp án trên."
+    ],
+    "answer": 3
+  },
+  {
+    "id": 66,
+    "chapter": 6,
+    "question": "Sản phẩm phái sinh là gì?",
+    "options": [
+      "Một hợp đồng tài chính của ngân hàng để giao dịch một tài sản vào một thời điểm trong tương lai với một mức giá được ấn định trước.",
+      "Một hợp đồng tài chính của hai hoặc nhiều bên để giao dịch một tài sản vào một thời điểm trong tương lai với một mức giá tại thời điểm giao dịch.",
+      "Một hợp đồng tài chính giữa hai hoặc nhiều bên để giao dịch một tài sản vào một thời điểm trong tương lai với một mức giá được ấn định trước.",
+      "Một hợp đồng tài chính của ngân hàng để giao dịch một tài sản vào một thời điểm trong tương lai với một mức giá tại thời điểm giao dịch."
+    ],
+    "answer": 2
+  },
+  {
+    "id": 67,
+    "chapter": 6,
+    "question": "Sản phẩm phái sinh giá trị phụ thuộc vào?",
+    "options": [
+      "Tài sản cơ sở",
+      "Lãi suất cho vay",
+      "Tỷ giá ngoại tệ",
+      "Kết quả kinh doanh của doanh nghiệp"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 68,
+    "chapter": 6,
+    "question": "Tác dụng của sản phẩm tài chính phái sinh?",
+    "options": [
+      "Giảm rủi ro (hedging)",
+      "Đánh cược với sự biến động của giá cả tài sản cơ sở để tìm kiếm lợi nhuận",
+      "Tham gia vào nhiều thị trường tài chính khác nhau để hưởng chênh lệch giá",
+      "Tất cả đáp án trên"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 69,
+    "chapter": 6,
+    "question": "Người mua sản phẩm tài chính phái sinh gọi là gì?",
+    "options": [
+      "Có vị thế dài",
+      "Có vị thế ngắn",
+      "Có vị thế trung bình",
+      "Không có vị thế gì"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 70,
+    "chapter": 6,
+    "question": "Đâu không phải sản phẩm phái sinh?",
+    "options": [
+      "Hợp đồng kỳ hạn",
+      "Hợp đồng tương lai",
+      "Hợp đồng quyền chọn",
+      "Hợp đồng giao ngay"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 71,
+    "chapter": 6,
+    "question": "Đặc điểm nào không thuộc hợp đồng kỳ hạn:",
+    "options": [
+      "Giá trị hợp đồng không bị điều chỉnh cho đến thời hạn của hợp đồng",
+      "Rủi ro tín dụng không được sự bảo đảm của sở giao dịch",
+      "Hợp đồng không cần thông qua sở giao dịch",
+      "Là hợp đồng được tiêu chuẩn hóa"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 72,
+    "chapter": 6,
+    "question": "Tại thời điểm ký hợp đồng kỳ hạn, điều gì sẽ xảy ra?",
+    "options": [
+      "Có sự trao đổi tài sản cơ sở.",
+      "Không có sự trao đổi tài sản cơ sở hay thanh toán tiền.",
+      "Thanh toán tiền ngay lập tức.",
+      "Ký quỹ bắt buộc."
+    ],
+    "answer": 1
+  },
+  {
+    "id": 73,
+    "chapter": 6,
+    "question": "Ưu điểm nào sau đây không phải của hợp đồng kỳ hạn?",
+    "options": [
+      "Linh hoạt về quy mô hợp đồng.",
+      "Không cần tổ chức trung gian.",
+      "Tính thanh khoản cao.",
+      "Thỏa thuận giữa hai bên."
+    ],
+    "answer": 2
+  },
+  {
+    "id": 74,
+    "chapter": 6,
+    "question": "Một công ty sản xuất đồ trang sức muốn cố định giá mua 100 tấn vàng vào ngày 1/8/N. Công ty này có thể mua vàng theo hợp đồng có kỳ hạn 3 tháng từ bây giờ (tức ngày 1/6/N). Ngày giao hàng trong hợp đồng kỳ hạn là:",
+    "options": [
+      "1/6/N",
+      "Không thể xác định được.",
+      "1/9/N",
+      "1/8/N"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 75,
+    "chapter": 6,
+    "question": "Công ty XYZ ký hợp đồng mua kỳ hạn mua hàng hóa A vào ngày 25/8/N. Nếu tại thời điểm đáo hạn của hợp đồng kỳ hạn, giá thực tế hàng hóa A trên thị trường giảm so với giá thực hiện của hợp đồng, công ty sẽ:",
+    "options": [
+      "Có lãi",
+      "Bị lỗ",
+      "Không thể xác định được lãi hay lỗ của công ty C vào ngày đáo hạn hợp đồng.",
+      "Không xác định được kết quả."
+    ],
+    "answer": 1
+  },
+  {
+    "id": 76,
+    "chapter": 6,
+    "question": "Trong hợp đồng kỳ hạn, giá giao dịch:",
+    "options": [
+      "Được ấn định tại ngày đáo hạn hợp đồng và không thay đổi theo giá thị trường.",
+      "Được ấn định từ ngày các bên ký kết hợp đồng và điều chỉnh lại theo giá thị trường.",
+      "Được ấn định từ ngày các bên ký kết hợp đồng và không thay đổi theo giá thị trường.",
+      "Không ấn định giá giao dịch mà theo giá thị trường"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 77,
+    "chapter": 6,
+    "question": "Hợp đồng kỳ hạn và hợp đồng tương lai giống nhau ở:",
+    "options": [
+      "Cùng giao dịch một cách có tổ chức qua sở giao dịch",
+      "Việc thanh toán được tiến hành tại thời điểm kết thúc hợp đồng",
+      "Giá trị hợp đồng không thay đổi trong suốt thời hạn của hợp đồng",
+      "Rủi ro tín dụng được bảo đảm một phần của sở giao dịch"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 78,
+    "chapter": 6,
+    "question": "Đặc điểm nào không thuộc hợp đồng tương lai:",
+    "options": [
+      "Giá trị hợp đồng được điều chỉnh hàng ngày theo điều kiện thị trường",
+      "Là loại hợp đồng được tiêu chuẩn hóa",
+      "Hợp đồng được thỏa thuận song phương không qua sở giao dịch",
+      "Một phần rủi ro tín dụng được bảo đảm của sở giao dịch"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 79,
+    "chapter": 6,
+    "question": "Cách thanh toán tiền lãi lỗ của nhà đầu tư khi tham gia hợp đồng tương lai là:",
+    "options": [
+      "Thanh toán hàng ngày bằng cách ghi tăng hoặc khấu trừ vào tài khoản ký quỹ",
+      "Thanh toán định kỳ",
+      "Thanh toán tại thời điểm kết thúc hợp đồng",
+      "Không được thanh toán cho đến khi đáo hạn đồng"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 80,
+    "chapter": 6,
+    "question": "Mức giá chuyển giao trong hợp đồng tương lai được điều chỉnh như thế nào?",
+    "options": [
+      "Không thay đổi trong suốt thời gian hợp đồng.",
+      "Chỉ thay đổi sau khi hợp đồng đáo hạn.",
+      "Thay đổi hàng phiên trên thị trường.",
+      "Chỉ thay đổi nếu có sự đồng ý của cả hai bên."
+    ],
+    "answer": 2
+  },
+  {
+    "id": 81,
+    "chapter": 6,
+    "question": "Hợp đồng tương lai yêu cầu các bên tham gia phải mở tài khoản nào tại sàn giao dịch?",
+    "options": [
+      "Tài khoản ký quỹ.",
+      "Tài khoản tiết kiệm.",
+      "Tài khoản giao dịch cổ phiếu.",
+      "Tài khoản thanh toán."
+    ],
+    "answer": 0
+  },
+  {
+    "id": 82,
+    "chapter": 6,
+    "question": "Số dư tài khoản ký quỹ của bên tham gia giao dịch có được điểm gì?",
+    "options": [
+      "Giá không thay đổi so với giá đã ký và không được thấp hơn mức ký quỹ bắt buộc",
+      "Giá không thay đổi so với giá đã ký và luôn thấp hơn mức ký quỹ bắt buộc",
+      "Luôn thay đổi theo giá giao dịch hàng ngày và luôn thấp hơn mức ký quỹ bắt buộc",
+      "Luôn thay đổi theo giá giao dịch hàng ngày và không được thấp hơn mức ký quỹ bắt buộc"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 83,
+    "chapter": 6,
+    "question": "Nhược điểm của hợp đồng tương lai?",
+    "options": [
+      "Không yêu cầu ký quỹ.",
+      "Không thể sang nhượng lại tại bất kỳ thời điểm nào trước khi hợp đồng hết hạn.",
+      "Hợp đồng bắt buộc thực hiện khi đến hạn chứ không có quyền chọn",
+      "Chỉ một bên tham gia có thể sang nhượng lại tại bất kỳ thời điểm nào trước khi hợp đồng hết hạn"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 84,
+    "chapter": 6,
+    "question": "Hợp đồng quyền chọn có đặc điểm gì nổi bật?",
+    "options": [
+      "Hợp đồng có quyền, không phải có nghĩa vụ.",
+      "Hợp đồng có lợi cho quyền chọn mua hơn chọn bán",
+      "Hợp đồng buộc cả người mua và người bán phải thực hiện giao dịch.",
+      "Hợp đồng chỉ áp dụng cho hàng hóa như dầu mỏ, gạo."
+    ],
+    "answer": 0
+  },
+  {
+    "id": 85,
+    "chapter": 6,
+    "question": "Quyền chọn kiểu Châu Âu khác với kiểu Mỹ ở điểm nào?",
+    "options": [
+      "Châu Âu cho phép thực hiện quyền chọn vào bất kỳ thời điểm nào.",
+      "Mỹ chỉ cho phép thực hiện quyền chọn vào ngày đáo hạn.",
+      "Châu Âu chỉ cho phép thực hiện quyền chọn vào ngày đáo hạn.",
+      "Mỹ không yêu cầu thanh toán phí quyền chọn."
+    ],
+    "answer": 2
+  },
+  {
+    "id": 86,
+    "chapter": 6,
+    "question": "Nếu giá thị trường của tài sản cơ sở lớn hơn giá thực hiện (S(T) > K), quyền chọn mua có giá trị gì?",
+    "options": [
+      "Không có giá trị.",
+      "Có giá trị bằng S(T) - K.",
+      "Có giá trị bằng K - S(T).",
+      "Giá trị luôn bằng 0."
+    ],
+    "answer": 1
+  },
+  {
+    "id": 87,
+    "chapter": 6,
+    "question": "Nếu giá thị trường của tài sản cơ sở nhỏ hơn giá thực hiện (S(T) < K), quyền chọn bán sẽ như thế nào?",
+    "options": [
+      "Không có giá trị.",
+      "Có giá trị bằng S(T) - K.",
+      "Có giá trị bằng K - S(T).",
+      "Giá trị bằng phí quyền chọn."
+    ],
+    "answer": 2
+  },
+  {
+    "id": 88,
+    "chapter": 6,
+    "question": "Đối với người mua quyền chọn bán, khoản lỗ tối đa phải chịu là bao nhiêu?",
+    "options": [
+      "Phí quyền mua P",
+      "Sự chênh lệch giá thực hiện và giá thị trường.",
+      "Không giới hạn.",
+      "Giá trị tài sản cơ sở."
+    ],
+    "answer": 0
+  },
+  {
+    "id": 89,
+    "chapter": 6,
+    "question": "Đối với người bán quyền chọn bán, khoản lỗ tối đa phải chịu là bao nhiêu?",
+    "options": [
+      "Phí quyền mua P",
+      "Sự chênh lệch giá thực hiện và giá thị trường.",
+      "Không giới hạn.",
+      "Giá trị tài sản cơ sở."
+    ],
+    "answer": 1
+  },
+  {
+    "id": 90,
+    "chapter": 6,
+    "question": "Hợp đồng hoán đổi (Swap Contract) là gì?",
+    "options": [
+      "Là hợp đồng trao đổi tài sản cơ sở giữa hai bên tại thời điểm ký kết.",
+      "Là hợp đồng hai bên đối tác trao đổi một dòng tiền này lấy một dòng tiền khác của bên kia.",
+      "Là hợp đồng mua bán chứng khoán trên thị trường tập trung.",
+      "Là hợp đồng bắt buộc các bên phải thanh toán tiền gốc ngay từ đầu."
+    ],
+    "answer": 1
+  },
+  {
+    "id": 91,
+    "chapter": 6,
+    "question": "Hợp đồng hoán đổi thường giao dịch trên thị trường nào?",
+    "options": [
+      "Thị trường tập trung (Sở giao dịch chứng khoán).",
+      "Thị trường phi tập trung (OTC).",
+      "Thị trường ngoại tệ giao ngay.",
+      "Thị trường kỳ hạn."
+    ],
+    "answer": 1
+  },
+  {
+    "id": 92,
+    "chapter": 6,
+    "question": "Hợp đồng hoán đổi tiền tệ (Currency Swap) khác với hoán đổi lãi suất (Interest Rate Swap) ở điểm nào?",
+    "options": [
+      "Hoán đổi tiền tệ là hoán đổi giữa hai đồng tiền khác nhau, hoán đổi lãi suất trên cùng một đồng tiền tệ.",
+      "Hoán đổi lãi suất là hoán đổi giữa hai đồng tiền khác nhau, hoán đổi tiền tệ trên cùng một đồng tiền tệ.",
+      "Hoán đổi lãi suất là hoán đổi giữa nước xuất khẩu và ngân hàng, hoán đổi tiền tệ giữa nước xuất khẩu và nhập khẩu",
+      "Hoán đổi tiền tệ là hoán đổi giữa nước xuất khẩu và ngân hàng, hoán đổi lãi suất giữa nước xuất khẩu và nhập khẩu"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 93,
+    "chapter": 6,
+    "question": "Hợp đồng hoán đổi tiền tệ (Currency Swap) khác với hoán đổi lãi suất (Interest Rate Swap) ở điểm nào?",
+    "options": [
+      "Hoán đổi tiền tệ bao gồm cả lãi suất và tiền gốc.",
+      "Hoán đổi lãi suất chỉ áp dụng trên các tài sản cơ sở.",
+      "Hoán đổi tiền tệ chỉ áp dụng trên lãi suất danh nghĩa.",
+      "Hoán đổi lãi suất bao gồm cả hoán đổi lãi suất và tiền gốc."
+    ],
+    "answer": 0
+  },
+  {
+    "id": 94,
+    "chapter": 6,
+    "question": "Hợp đồng hoán đổi tiền tệ giúp doanh nghiệp đạt mục tiêu nào?",
+    "options": [
+      "Tiếp cận vốn rẻ hơn ở đồng tiền mong muốn.",
+      "Giảm thiểu rủi ro vận hành.",
+      "Tăng chi phí sử dụng vốn.",
+      "Giảm giá trị của các tài sản cố định."
+    ],
+    "answer": 0
+  },
+  {
+    "id": 95,
+    "chapter": 6,
+    "question": "Trong hợp đồng hoán đổi tiền tệ, tại thời điểm kết thúc hợp đồng, hai bên sẽ làm gì?",
+    "options": [
+      "Ký kết hợp đồng mới.",
+      "Thanh lý toàn bộ tài sản.",
+      "Hoán đổi lại tiền gốc ban đầu.",
+      "Chỉ hoàn lại lãi suất."
+    ],
+    "answer": 2
+  },
+  {
+    "id": 96,
+    "chapter": 7,
+    "question": "Theo Basel, Stress Testing nhằm mục đích gì?",
+    "options": [
+      "Đưa ra dự báo lợi nhuận trong điều kiện kinh tế thuận lợi.",
+      "Đánh giá khả năng chịu đựng rủi ro của ngân hàng trước các sự kiện cực độ.",
+      "Xác định xác suất xảy ra các sự kiện cực độ.",
+      "Đảm bảo tỷ lệ an toàn vốn luôn duy trì ổn định."
+    ],
+    "answer": 1
+  },
+  {
+    "id": 97,
+    "chapter": 7,
+    "question": "Một hạn chế lớn của Stress Testing là gì?",
+    "options": [
+      "Không xác định được tổn thất tiềm năng.",
+      "Không cung cấp xác suất xảy ra của các sự kiện cực độ.",
+      "Chỉ áp dụng được cho các ngân hàng lớn.",
+      "Không sử dụng được trong điều kiện kinh tế bất lợi."
+    ],
+    "answer": 1
+  },
+  {
+    "id": 98,
+    "chapter": 7,
+    "question": "Mục tiêu chính của chấm điểm tín dụng là gì?",
+    "options": [
+      "Đảm bảo lợi nhuận cho tổ chức tín dụng.",
+      "Đánh giá sự uy tín của khách hàng và giảm thiểu rủi ro tín dụng.",
+      "Tăng lãi suất vay của khách hàng.",
+      "Phân tích lợi nhuận từ các khoản đầu tư của ngân hàng."
+    ],
+    "answer": 1
+  },
+  {
+    "id": 99,
+    "chapter": 7,
+    "question": "Mô hình Black-Scholes được sử dụng để làm gì?",
+    "options": [
+      "Định giá cổ phiếu và trái phiếu.",
+      "Đánh giá hiệu quả hoạt động của doanh nghiệp.",
+      "Kiểm tra sự biến động giá theo thời gian của các công cụ tài chính",
+      "Phân tích thị trường bất động sản."
+    ],
+    "answer": 2
+  },
+  {
+    "id": 100,
+    "chapter": 7,
+    "question": "Lãi suất trong mô hình Black-Scholes được giả định như thế nào?",
+    "options": [
+      "Biến động liên tục theo thời gian.",
+      "Phụ thuộc vào thị trường tài chính.",
+      "Tăng dần theo thời gian.",
+      "Cố định và không có rủi ro."
+    ],
+    "answer": 3
+  }
+]
